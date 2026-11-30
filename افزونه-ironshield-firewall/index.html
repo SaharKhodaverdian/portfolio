@@ -1,0 +1,1784 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head><meta charset="UTF-8">
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<title>افزونه IronShield Firewall – Sahar Khodaverdian</title>
+<meta name="robots" content="noindex, nofollow">
+
+
+
+
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<link rel="stylesheet" id="wp-block-library-css" href="/portfolio/wp-includes/css/dist/block-library/style.min.css?ver=7.1.5" media="all">
+<style id="safe-svg-svg-icon-style-inline-css">
+.wp-block-safe-svg-svg-icon a{align-self:center}.safe-svg-cover{text-align:center}.safe-svg-cover .safe-svg-inside{display:inline-block;max-width:100%}.safe-svg-cover svg{fill:currentColor;height:100%;max-height:100%;max-width:100%;width:100%}
+
+/*# sourceURL=/portfolio/wp-content/plugins/safe-svg/dist/safe-svg-block-frontend.css */
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: 800px;--wp--style--global--wide-size: 1200px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:root :where(.wp-block-icon svg){width: 24px;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel="stylesheet" id="hello-elementor-css" href="/portfolio/wp-content/themes/hello-elementor/assets/css/reset.css?ver=3.5.2" media="all">
+<link rel="stylesheet" id="hello-elementor-theme-style-css" href="/portfolio/wp-content/themes/hello-elementor/assets/css/theme.css?ver=3.5.2" media="all">
+<link rel="stylesheet" id="hello-elementor-header-footer-css" href="/portfolio/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=3.5.2" media="all">
+<link rel="stylesheet" id="elementor-frontend-css" href="/portfolio/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.2" media="all">
+<style id="elementor-frontend-inline-css">
+.elementor-kit-6{--e-global-color-primary:#FFFFFF;--e-global-color-secondary:#8C7562;--e-global-color-text:#D8C5AD;--e-global-color-accent:#F8EFE3;--e-global-color-e3e208e:#332821;--e-global-color-7cf728e:#FFFEFD;--e-global-typography-primary-font-family:"IRANF";--e-global-typography-primary-font-size:35px;--e-global-typography-primary-font-weight:700;--e-global-typography-primary-text-transform:capitalize;--e-global-typography-primary-text-decoration:none;--e-global-typography-primary-line-height:35px;--e-global-typography-primary-letter-spacing:0px;--e-global-typography-primary-word-spacing:0px;--e-global-typography-secondary-font-family:"IRANF";--e-global-typography-secondary-font-size:18px;--e-global-typography-secondary-font-weight:400;--e-global-typography-text-font-family:"IRANF";--e-global-typography-text-font-weight:400;--e-global-typography-text-text-decoration:none;--e-global-typography-accent-font-family:"IRANF";--e-global-typography-accent-font-weight:500;background-color:#0A0909;color:var( --e-global-color-primary );font-family:var( --e-global-typography-text-font-family );font-weight:var( --e-global-typography-text-font-weight );text-decoration:var( --e-global-typography-text-text-decoration );overscroll-behavior:auto;}.elementor-kit-6 button,.elementor-kit-6 input[type="button"],.elementor-kit-6 input[type="submit"],.elementor-kit-6 .elementor-button{background-color:#FFFFFF50;font-family:var( --e-global-typography-accent-font-family );font-weight:var( --e-global-typography-accent-font-weight );color:#FFFFFF;border-style:none;border-radius:20px 20px 20px 20px;padding:15px 30px 15px 30px;}.elementor-kit-6 button:hover,.elementor-kit-6 button:focus,.elementor-kit-6 input[type="button"]:hover,.elementor-kit-6 input[type="button"]:focus,.elementor-kit-6 input[type="submit"]:hover,.elementor-kit-6 input[type="submit"]:focus,.elementor-kit-6 .elementor-button:hover,.elementor-kit-6 .elementor-button:focus{background-color:var( --e-global-color-primary );color:var( --e-global-color-secondary );}.elementor-kit-6 e-page-transition{background-color:#FFBC7D;}.elementor-kit-6 a{color:#FFFFFF;font-family:"Vazirmatn";font-weight:500;text-decoration:none;}.elementor-kit-6 h1{color:#FFFFFF;}.elementor-kit-6 h2{color:#FFFFFF;}.elementor-kit-6 h3{color:#FFFFFF;}.elementor-kit-6 h4{color:#FFFFFF;}.elementor-kit-6 h5{color:#FFFFFF;}.elementor-kit-6 h6{color:#FFFFFF;}.elementor-kit-6 img{border-style:none;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:100%;}.e-con{--container-max-width:100%;--container-default-padding-top:0px;--container-default-padding-right:0px;--container-default-padding-bottom:0px;--container-default-padding-left:0px;}.elementor-widget:not(:last-child){margin-block-end:0px;}.elementor-element{--widgets-spacing:0px 0px;--widgets-spacing-row:0px;--widgets-spacing-column:0px;}{}h1.entry-title{display:var(--page-title-display);}.site-header{padding-inline-end:40px;padding-inline-start:40px;}.site-header .site-navigation ul.menu > li > a{color:var( --e-global-color-primary );}.site-header .site-navigation ul.menu > li.menu-item-has-children::after{color:var( --e-global-color-primary );}.site-header .site-navigation-toggle .site-navigation-toggle-icon{color:var( --e-global-color-primary );}.site-footer{padding-inline-end:30px;padding-inline-start:30px;}footer .footer-inner .site-navigation a{color:var( --e-global-color-primary );}@media(max-width:1024px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:767px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}
+/* Start Custom Fonts CSS */@font-face {
+	font-family: 'IRANF';
+	font-display: auto;
+	src: url('/portfolio/wp-content/uploads/2026/09/IRANFaNum.ttf') format('truetype');
+}
+/* End Custom Fonts CSS */
+.e-heading-base a, .e-paragraph-base a { all: unset; cursor: pointer; }.elementor :where(.e-svg-base) { width: var(--e-svg-width, 65px); height: var(--e-svg-height, 65px); }form[data-element_type="e-form"].form-state-success [data-element_type="e-form-success-message"],form[data-element_type="e-form"].form-state-error [data-element_type="e-form-error-message"]{ display: block; }.elementor-edit-mode [data-element_type="e-form-success-message"]:is(.elementor-element-editable, :has(.elementor-element-editable), :has(> .elementor-empty-view)),.elementor-edit-mode [data-element_type="e-form-error-message"]:is(.elementor-element-editable, :has(.elementor-element-editable), :has(> .elementor-empty-view)){ display: block; }.e-background-video { position: relative; overflow: hidden; }.e-background-video__media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; z-index: 0; }.e-background-video__content { position: relative; z-index: 1; flex: 1 1 auto; }.elementor-edit-mode .e-background-video__content.e-atomic-element:has(> .elementor-empty-view) { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; }.elementor-edit-mode .e-background-video__content.e-atomic-element:has(> .elementor-empty-view) > .elementor-empty-view.elementor-empty-view { position: relative; flex: 1 1 auto; min-height: 120px; height: auto; width: 100%; }.elementor-edit-mode .e-background-video__content.e-atomic-element:has(> .elementor-empty-view) > .elementor-empty-view > .elementor-first-add { position: absolute; inset: 0; width: 100%; height: 100%; }.e-background-video__controls { z-index: 2; }.e-background-video__play, .e-background-video__pause { appearance: none; -webkit-appearance: none; }.e-background-video.e-background-video--playing .e-background-video__play { display: none; }.e-background-video.e-background-video--paused .e-background-video__pause { display: none; }.e-background-video:not(.e-background-video--playing):not(.e-background-video--paused) .e-background-video__controls,.e-background-video:not(.e-background-video--playing):not(.e-background-video--paused) .e-background-video__play,.e-background-video:not(.e-background-video--playing):not(.e-background-video--paused) .e-background-video__pause { display: none; }.e-accordion-item-header-base { list-style: none; }.e-accordion-item-header-base::-webkit-details-marker { display: none; }.e-accordion-item-base { interpolate-size: allow-keywords; }.e-accordion-item-base::details-content {block-size: 0; overflow: hidden;transition: block-size .3s ease, content-visibility .3s ease allow-discrete;}.e-accordion-item-base[open]::details-content { block-size: auto; }.e-accordion-item-icon-base, .e-accordion-item-icon-open-base { --e-svg-width: auto; --e-svg-height: 100%; }:where(.e-accordion-item-icon-base, .e-accordion-item-icon-open-base) .e-svg-base { max-width: 100%; }.e-accordion-item-icon-base.e-accordion-item-icon-base .e-svg-base svg, .e-accordion-item-icon-open-base.e-accordion-item-icon-open-base .e-svg-base svg { width: auto !important; }.e-accordion-item-icon-base svg, .e-accordion-item-icon-open-base svg { transition: transform .3s ease; }.e-accordion-item-base:not([open]) > summary :is(.e-accordion-item-icon-base, .e-accordion-item-icon-open-base) svg { transform: rotate(var(--e-accordion-icon-rotation-closed)); }.e-accordion-item-base[open] > summary :is(.e-accordion-item-icon-base, .e-accordion-item-icon-open-base) svg { transform: rotate(var(--e-accordion-icon-rotation, 180deg)); }.e-accordion-item-header-base.e-accordion-item-header-base:has(> .e-accordion-item-icon-open-base) { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }.e-accordion-item-header-base:has(> .e-accordion-item-icon-open-base) > .e-accordion-item-title-base { grid-column: 1; grid-row: 1; }.e-accordion-item-header-base:has(> .e-accordion-item-icon-open-base) > :is(.e-accordion-item-icon-base, .e-accordion-item-icon-open-base) { grid-column: 2; grid-row: 1; }.e-accordion-item-base .e-accordion-item-icon-open-base.e-accordion-item-icon-open-base { visibility: hidden; }.e-accordion-item-base[open] > summary .e-accordion-item-icon-open-base { visibility: visible; }.e-accordion-item-base[open] > summary:has(.e-accordion-item-icon-open-base) .e-accordion-item-icon-base { visibility: hidden; }.e-list-item-marker-base { --e-svg-width: 0.6em; --e-svg-height: 0.6em; }:where(.e-list-item-marker-base) .e-svg-base { flex-shrink: 0; }.e-list-item-marker-base .e-svg-base svg { display: block; }
+.e-form-textarea-base:not([data-resizable]) { resize: none; } .e-form-submit-button-base { cursor: pointer; box-sizing: border-box; } .e-a6adf31 { display: none !important; } .elementor-editor-active .e-form-recaptcha-score-base { display: none !important; }
+.elementor-2013 .elementor-element.elementor-element-4bcec16d{--display:flex;}.elementor-2013 .elementor-element.elementor-element-89c3d28{--spacer-size:50px;}.elementor-2013 .elementor-element.elementor-element-2d4a8b0{--display:flex;--justify-content:center;}.elementor-2013 .elementor-element.elementor-element-53fce88{--spacer-size:25px;}.elementor-2013 .elementor-element.elementor-element-be2cc9a{--display:flex;}.elementor-2013 .elementor-element.elementor-element-2bea959 img{width:80%;border-style:solid;border-width:1px 1px 1px 1px;border-color:#D038A160;border-radius:20px 20px 20px 20px;}.elementor-2013 .elementor-element.elementor-element-3540e38{--spacer-size:50px;}.elementor-2013 .elementor-element.elementor-element-1d280840{text-align:justify;font-size:20px;}.elementor-2013 .elementor-element.elementor-element-ce41b7e{--spacer-size:50px;}.elementor-2013 .elementor-element.elementor-element-94a9529{--display:flex;--justify-content:center;}.elementor-2013 .elementor-element.elementor-element-6bdbdc2{--display:flex;--justify-content:center;}.elementor-2013 .elementor-element.elementor-element-ec2df42{--spacer-size:20px;}:root{--page-title-display:none;}@media(min-width:768px){.elementor-2013 .elementor-element.elementor-element-4bcec16d{--content-width:1200px;}.elementor-2013 .elementor-element.elementor-element-be2cc9a{--width:75%;}.elementor-2013 .elementor-element.elementor-element-94a9529{--content-width:1400px;}}
+.elementor-2053 .elementor-element.elementor-element-b9b66c3{--display:flex;--min-height:70px;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--justify-content:space-between;--align-items:center;--z-index:1000;}.elementor-2053 .elementor-element.elementor-element-56d2072 img{width:130px;}.elementor-2053 .elementor-element.elementor-element-679e18f.elementor-element{--align-self:center;}.elementor-2053 .elementor-element.elementor-element-679e18f .elementor-nav-menu .elementor-item{font-family:"IRANF";}.elementor-2053 .elementor-element.elementor-element-679e18f .elementor-nav-menu--main .elementor-item{color:#FFFFFF80;fill:#FFFFFF80;}.elementor-2053 .elementor-element.elementor-element-679e18f .elementor-nav-menu--main .elementor-item:hover,
+					.elementor-2053 .elementor-element.elementor-element-679e18f .elementor-nav-menu--main .elementor-item.elementor-item-active,
+					.elementor-2053 .elementor-element.elementor-element-679e18f .elementor-nav-menu--main .elementor-item.highlighted,
+					.elementor-2053 .elementor-element.elementor-element-679e18f .elementor-nav-menu--main .elementor-item:focus{color:var( --e-global-color-primary );fill:var( --e-global-color-primary );}.elementor-2053 .elementor-element.elementor-element-679e18f .elementor-nav-menu--main .elementor-item.elementor-item-active{color:#FFFFFF;}.elementor-2053 .elementor-element.elementor-element-b2f8f46{--display:flex;--min-height:70px;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--justify-content:space-between;--align-items:center;--z-index:1000;}.elementor-2053 .elementor-element.elementor-element-0c3015a{--display:flex;}.elementor-theme-builder-content-area{height:400px;}.elementor-location-header:before, .elementor-location-footer:before{content:"";display:table;clear:both;}@media(max-width:767px){.elementor-2053 .elementor-element.elementor-element-b2f8f46{--width:100%;--min-height:70px;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2053 .elementor-element.elementor-element-b2f8f46.e-con{--align-self:center;}.elementor-2053 .elementor-element.elementor-element-0c3015a{--width:100%;--justify-content:center;--align-items:flex-start;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-2053 .elementor-element.elementor-element-0c3015a.e-con{--align-self:flex-start;}.elementor-2053 .elementor-element.elementor-element-f2dab7f{width:100%;max-width:100%;text-align:center;}.elementor-2053 .elementor-element.elementor-element-f2dab7f > .elementor-widget-container{margin:50px 0px 0px 0px;}.elementor-2053 .elementor-element.elementor-element-f2dab7f.elementor-element{--align-self:flex-start;}.elementor-2053 .elementor-element.elementor-element-f2dab7f img{width:100px;}}@media(min-width:768px){.elementor-2053 .elementor-element.elementor-element-b9b66c3{--content-width:1200px;}}/* Start custom CSS for nav-menu, class: .elementor-element-679e18f */.elementor-2053 .elementor-element.elementor-element-679e18f {
+    direction: rtl;
+}/* End custom CSS */
+/* Start custom CSS for container, class: .elementor-element-b9b66c3 *//* هدر در حالت عادی */
+.site-header {
+    position: fixed;
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+
+    transition:
+        top 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+        width 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+        height 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+        border-radius 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+        backdrop-filter 0.5s ease,
+        box-shadow 0.6s ease;
+}
+
+/* هدر بعد از اسکرول */
+.site-header.is-scrolled {
+    top: 20px; 
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    width: 90%;
+    height: 70px;
+    border-radius: 999px;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.30);
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.08),
+        0 2px 8px rgba(0, 0, 0, 0.04);
+}/* End custom CSS */
+/* Start custom CSS for container, class: .elementor-element-b2f8f46 *//* هدر در حالت عادی */
+.site-header {
+    position: fixed;
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+
+    transition:
+        top 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+        width 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+        height 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+        border-radius 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+        backdrop-filter 0.5s ease,
+        box-shadow 0.6s ease;
+}
+
+/* هدر بعد از اسکرول */
+.site-header.is-scrolled {
+    top: 20px; 
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    width: 90%;
+    height: 70px;
+    border-radius: 999px;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.30);
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.08),
+        0 2px 8px rgba(0, 0, 0, 0.04);
+}/* End custom CSS */
+.elementor-2067 .elementor-element.elementor-element-aa50762{--display:flex;--min-height:70px;--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );}.elementor-2067 .elementor-element.elementor-element-d28c9fc{--display:flex;--min-height:70px;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--justify-content:space-between;--align-items:center;--padding-top:0px;--padding-bottom:0px;--padding-left:20px;--padding-right:20px;}.elementor-2067 .elementor-element.elementor-element-d432a0b{--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--justify-content:flex-start;--align-items:center;}.elementor-2067 .elementor-element.elementor-element-d57a873{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;}.elementor-2067 .elementor-element.elementor-element-5ec3056{--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--justify-content:flex-start;--align-items:center;}.elementor-2067 .elementor-element.elementor-element-42f502f.elementor-element{--align-self:center;}.elementor-2067 .elementor-element.elementor-element-77ff1e0{--display:flex;--min-height:60px;--flex-direction:row-reverse;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap-reverse;--gap:10px 10px;--row-gap:10px;--column-gap:10px;}.elementor-2067 .elementor-element.elementor-element-58742e1{--display:flex;--min-height:60px;--justify-content:center;--align-items:flex-start;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );}.elementor-2067 .elementor-element.elementor-element-f248674{--display:flex;--min-height:60px;}.elementor-2067 .elementor-element.elementor-element-277d04c{--display:flex;--min-height:20px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:20px;}.elementor-2067 .elementor-element.elementor-element-277d04c.e-con{--align-self:flex-end;}.elementor-2067 .elementor-element.elementor-element-b994104 > .elementor-widget-container{margin:0px 0px 0px 0px;padding:0px 0px 0px 0px;}.elementor-2067 .elementor-element.elementor-element-b994104{text-align:end;}.elementor-2067 .elementor-element.elementor-element-b994104 .elementor-heading-title{font-weight:800;}.elementor-2067 .elementor-element.elementor-element-f793280{--display:flex;--min-height:40px;--justify-content:center;}.elementor-2067 .elementor-element.elementor-element-c53cbaa.elementor-element{--align-self:flex-end;}.elementor-2067 .elementor-element.elementor-element-c53cbaa .elementor-menu-toggle{margin:0 auto;}.elementor-2067 .elementor-element.elementor-element-c53cbaa .elementor-nav-menu .elementor-item{font-family:"IRANF";}.elementor-2067 .elementor-element.elementor-element-c53cbaa .elementor-nav-menu--main .elementor-item{color:#FFFFFF80;fill:#FFFFFF80;padding-left:20px;padding-right:20px;padding-top:0px;padding-bottom:0px;}.elementor-2067 .elementor-element.elementor-element-c53cbaa .elementor-nav-menu--main .elementor-item:hover,
+					.elementor-2067 .elementor-element.elementor-element-c53cbaa .elementor-nav-menu--main .elementor-item.elementor-item-active,
+					.elementor-2067 .elementor-element.elementor-element-c53cbaa .elementor-nav-menu--main .elementor-item.highlighted,
+					.elementor-2067 .elementor-element.elementor-element-c53cbaa .elementor-nav-menu--main .elementor-item:focus{color:var( --e-global-color-primary );fill:var( --e-global-color-primary );}.elementor-2067 .elementor-element.elementor-element-c53cbaa .elementor-nav-menu--main .elementor-item.elementor-item-active{color:var( --e-global-color-primary );}.elementor-2067 .elementor-element.elementor-element-c53cbaa{--e-nav-menu-horizontal-menu-item-margin:calc( 0px / 2 );}.elementor-2067 .elementor-element.elementor-element-c53cbaa .elementor-nav-menu--main:not(.elementor-nav-menu--layout-horizontal) .elementor-nav-menu > li:not(:last-child){margin-bottom:0px;}.elementor-2067 .elementor-element.elementor-element-15fba7c{--display:flex;--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--margin-top:50px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;}.elementor-2067 .elementor-element.elementor-element-076f08d.elementor-element{--align-self:center;}.elementor-2067 .elementor-element.elementor-element-076f08d{text-align:center;}.elementor-2067 .elementor-element.elementor-element-076f08d .elementor-heading-title{font-size:12px;color:#FFFFFF90;}.elementor-2067 .elementor-element.elementor-element-821690b{--spacer-size:20px;}.elementor-2067 .elementor-element.elementor-element-bb37de0{--display:flex;--min-height:70px;--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );}.elementor-theme-builder-content-area{height:400px;}.elementor-location-header:before, .elementor-location-footer:before{content:"";display:table;clear:both;}@media(max-width:767px){.elementor-2067 .elementor-element.elementor-element-bb37de0{--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}}@media(min-width:768px){.elementor-2067 .elementor-element.elementor-element-d28c9fc{--width:1200px;}.elementor-2067 .elementor-element.elementor-element-58742e1{--width:fit-content;}}/* Start custom CSS for nav-menu, class: .elementor-element-c53cbaa */.elementor-2067 .elementor-element.elementor-element-c53cbaa {
+    direction: rtl;
+}/* End custom CSS */
+/*# sourceURL=elementor-frontend-inline-css */
+</style>
+<link rel="stylesheet" id="widget-image-css" href="/portfolio/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.4.2" media="all">
+<link rel="stylesheet" id="widget-nav-menu-css" href="/portfolio/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.4.2" media="all">
+<link rel="stylesheet" id="widget-heading-css" href="/portfolio/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.4.2" media="all">
+<link rel="stylesheet" id="widget-spacer-css" href="/portfolio/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.4.2" media="all">
+<link rel="stylesheet" id="base-desktop-css" href="/portfolio/wp-content/uploads/elementor/css/base-desktop.css?ver=6b0d86ba3f07c" media="all">
+<link rel="stylesheet" id="local-2013-frontend-desktop-css" href="/portfolio/wp-content/uploads/elementor/css/local-2013-frontend-desktop.css?ver=6b0d871826b4b" media="all">
+<link rel="stylesheet" id="base-mobile-css" href="/portfolio/wp-content/uploads/elementor/css/base-mobile.css?ver=6b0d86ba3f07c" media="(max-width:767px)">
+<style id="elementor-pro-custom-fonts-inline-css">
+@font-face {
+	font-family: 'IRANF';
+	font-display: auto;
+	src: url('/portfolio/wp-content/uploads/2026/09/IRANFaNum.ttf') format('truetype');
+}
+
+/*# sourceURL=elementor-pro-custom-fonts-inline-css */
+</style>
+<link rel="stylesheet" id="elementor-gf-vazirmatn-css" href="https://fonts.googleapis.com/css?family=Vazirmatn:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&amp;display=swap" media="all">
+<script id="jquery-core-js" src="/portfolio/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="/portfolio/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="/portfolio/xmlrpc.php?rsd">
+<meta name="generator" content="WordPress 7.1.5">
+<link rel="canonical" href="/portfolio/%D8%A7%D9%81%D8%B2%D9%88%D9%86%D9%87-ironshield-firewall/">
+<link rel="shortlink" href="/portfolio/?p=2013">
+<script>
+(function () {
+
+    function loadGSAP(callback) {
+
+        if (typeof gsap !== "undefined") {
+            callback();
+            return;
+        }
+
+        const script = document.createElement("script");
+
+        script.src = "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js";
+
+        script.onload = callback;
+
+        document.head.appendChild(script);
+    }
+
+
+    function initCard3D() {
+
+        const cards = document.querySelectorAll(
+            ".post-item.ekit-col-4"
+        );
+
+        if (!cards.length) {
+            return;
+        }
+
+
+        cards.forEach(function (card) {
+
+            // جلوگیری از اجرای دوباره
+            if (card.dataset.gsapTiltInitialized) {
+                return;
+            }
+
+            card.dataset.gsapTiltInitialized = "true";
+
+
+            /*
+             * حرکت Rotation X
+             *
+             * duration بیشتر = حرکت آرام‌تر
+             */
+            const rotateX = gsap.quickTo(card, "rotationX", {
+                duration: 0.8,
+                ease: "power2.out"
+            });
+
+
+            /*
+             * حرکت Rotation Y
+             */
+            const rotateY = gsap.quickTo(card, "rotationY", {
+                duration: 0.8,
+                ease: "power2.out"
+            });
+
+
+            /*
+             * تنظیمات سه‌بعدی
+             */
+            gsap.set(card, {
+                transformPerspective: 650,
+                transformStyle: "preserve-3d",
+                transformOrigin: "center center"
+            });
+
+
+            /*
+             * حرکت موس روی کارت
+             */
+            card.addEventListener("pointermove", function (e) {
+
+                if (e.pointerType !== "mouse") {
+                    return;
+                }
+
+                const rect = card.getBoundingClientRect();
+
+
+                /*
+                 * موقعیت موس نسبت به کارت
+                 */
+                const x = (e.clientX - rect.left) / rect.width;
+                const y = (e.clientY - rect.top) / rect.height;
+
+
+                /*
+                 * چرخش X
+                 *
+                 * از 8- تا 8 درجه
+                 */
+                rotateX(
+                    gsap.utils.interpolate(8, -8, y)
+                );
+
+
+                /*
+                 * چرخش Y
+                 *
+                 * از 8- تا 8 درجه
+                 */
+                rotateY(
+                    gsap.utils.interpolate(-8, 8, x)
+                );
+
+            });
+
+
+            /*
+             * برگشت نرم کارت
+             */
+            card.addEventListener("pointerleave", function () {
+
+                rotateX(0);
+                rotateY(0);
+
+            });
+
+        });
+
+    }
+
+
+    /*
+     * لود GSAP
+     */
+    loadGSAP(function () {
+
+        if (document.readyState === "loading") {
+
+            document.addEventListener(
+                "DOMContentLoaded",
+                initCard3D
+            );
+
+        } else {
+
+            initCard3D();
+
+        }
+
+    });
+
+})();
+</script>
+
+
+<style>
+
+/* =====================================================
+   3D CARD
+   ===================================================== */
+
+.post-item.ekit-col-4 {
+
+    position: relative;
+
+    transform-style: preserve-3d;
+
+    backface-visibility: hidden;
+
+    will-change: transform;
+
+    transition: box-shadow 0.5s ease;
+
+}
+
+
+/* کارت فعال بالاتر از بقیه */
+
+.post-item.ekit-col-4:hover {
+    z-index: 10;
+}
+
+
+/* =====================================================
+   SWIPER
+   ===================================================== */
+
+.elementor-element-2215 .swiper,
+.elementor-element-2215 .swiper-wrapper,
+.elementor-element-2215 .swiper-slide {
+    overflow: visible !important;
+}
+
+
+/* ارتفاع Swiper */
+
+.elementor-element-2215 .swiper-wrapper {
+    height: 450px;
+}
+
+</style>
+
+
+
+<script>
+(function () {
+    "use strict";
+
+    function loadGSAP(callback) {
+        if (typeof gsap !== "undefined") {
+            callback();
+            return;
+        }
+
+        const existingScript = document.querySelector(
+            'script[data-wrapper-gsap="true"]'
+        );
+
+        if (existingScript) {
+            existingScript.addEventListener("load", callback);
+            return;
+        }
+
+        const script = document.createElement("script");
+        script.src = "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js";
+        script.dataset.wrapperGsap = "true";
+        script.onload = callback;
+        document.head.appendChild(script);
+    }
+
+    function initCard3D() {
+
+        const cards = document.querySelectorAll(".wrapper-new");
+
+        if (!cards.length) return;
+
+        cards.forEach(function (card) {
+
+            if (card.dataset.gsapTiltInitialized) return;
+            card.dataset.gsapTiltInitialized = "true";
+
+            gsap.set(card, {
+                transformPerspective: 650,
+                transformStyle: "preserve-3d",
+                transformOrigin: "center center",
+                rotationX: 0,
+                rotationY: 0
+            });
+
+            const rotateX = gsap.quickTo(card, "rotationX", {
+                duration: 0.55,
+                ease: "power2.out"
+            });
+
+            const rotateY = gsap.quickTo(card, "rotationY", {
+                duration: 0.55,
+                ease: "power2.out"
+            });
+
+            card.addEventListener("pointermove", function (e) {
+
+                if (e.pointerType !== "mouse") return;
+
+                const rect = card.getBoundingClientRect();
+
+                if (!rect.width || !rect.height) return;
+
+                const x = gsap.utils.clamp(
+                    0, 1, (e.clientX - rect.left) / rect.width
+                );
+
+                const y = gsap.utils.clamp(
+                    0, 1, (e.clientY - rect.top) / rect.height
+                );
+
+                rotateX(gsap.utils.interpolate(8, -8, y));
+                rotateY(gsap.utils.interpolate(-8, 8, x));
+
+            });
+
+            card.addEventListener("pointerleave", function () {
+                rotateX(0);
+                rotateY(0);
+            });
+
+        });
+    }
+
+    loadGSAP(function () {
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", initCard3D);
+        } else {
+            initCard3D();
+        }
+    });
+
+})();
+</script>
+
+<style>
+
+/* 3D CARD */
+
+.wrapper-new {
+    position: relative;
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+    will-change: transform;
+    transition: box-shadow 0.3s ease;
+
+    border: 1px solid #ffffff80;
+    outline: none !important;
+}
+
+/* حذف بوردر در حالت هاور */
+
+.wrapper-new:hover,
+.wrapper-new:focus {
+    border: none !important;
+    outline: none !important;
+}
+
+.wrapper-new:hover {
+    z-index: 10;
+}
+
+/* دستگاه‌های لمسی */
+
+@media (hover: none) {
+    .wrapper-new {
+        transform: none !important;
+        will-change: auto;
+    }
+}
+
+/* کاهش حرکت */
+
+@media (prefers-reduced-motion: reduce) {
+    .wrapper-new {
+        transform: none !important;
+        will-change: auto;
+    }
+}
+
+</style>
+
+<style>
+.elementskit-entry-thumb img {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom: 1px solid #ffffff80;
+
+}
+
+.elementskit-post-image-card {
+    height: 440px;
+    width: 420px;
+}
+.ekit-col-4 {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0; 
+}
+	
+
+.elementskit-post-image-card:hover{
+    box-shadow: 0 0 20px #F2B367;
+    transition: 200ms;
+}
+
+
+</style>
+<style>
+.site-header {
+    transition:
+        transform 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+        width 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+        background-color 0.8s ease,
+        box-shadow 0.8s ease,
+        border-radius 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.site-header.is-scrolled {
+    transition-duration: 0.6s;
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () { const header = document.querySelector(".site-header"); if (!header) return; window.addEventListener("scroll", function () { if (window.scrollY > 80) { header.classList.add("is-scrolled"); } else { header.classList.remove("is-scrolled"); } }); });
+</script>
+
+<style>
+
+/* =================================
+   GLOBAL SCROLL REVEAL
+================================= */
+
+.has-scroll-reveal .scroll-reveal {
+    opacity: 0;
+    transform: translateY(35px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+
+    transition-delay: var(--reveal-delay, 0ms);
+
+    will-change: opacity, transform;
+}
+
+/* وقتی عنصر وارد محدوده دید می‌شود */
+
+.has-scroll-reveal .scroll-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* احترام به تنظیمات کاهش حرکت سیستم */
+
+@media (prefers-reduced-motion: reduce) {
+    .has-scroll-reveal .scroll-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+</style>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    document.documentElement.classList.add("has-scroll-reveal");
+
+    const elements = document.querySelectorAll(".scroll-reveal");
+
+    // بررسی تنظیمات کاهش حرکت کاربر
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        elements.forEach(element => {
+            element.classList.add("is-visible");
+        });
+        return;
+    }
+
+    // ایجاد تأخیر متوالی برای عناصر هر گروه
+    document.querySelectorAll(".scroll-stagger").forEach(group => {
+
+        const children = group.querySelectorAll(".scroll-reveal");
+
+        children.forEach((child, index) => {
+            child.style.setProperty(
+                "--reveal-delay",
+                `${index * 120}ms`
+            );
+        });
+
+    });
+
+    // تشخیص ورود عناصر به محدوده دید
+    const observer = new IntersectionObserver((entries, observer) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("is-visible");
+
+                // انیمیشن فقط یک بار اجرا شود
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    }, {
+        threshold: 0.12,
+        rootMargin: "0px 0px -40px 0px"
+    });
+
+    elements.forEach(element => {
+        observer.observe(element);
+    });
+
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/SplitText.min.js"></script>
+
+<script>
+(function () {
+
+    function initHorizontalAnimation() {
+
+        if (typeof gsap === "undefined") {
+            console.log("GSAP not loaded");
+            return;
+        }
+
+        if (typeof ScrollTrigger === "undefined") {
+            console.log("ScrollTrigger not loaded");
+            return;
+        }
+
+        if (typeof SplitText === "undefined") {
+            console.log("SplitText not loaded");
+            return;
+        }
+
+        gsap.registerPlugin(ScrollTrigger, SplitText);
+
+        const wrapper = document.querySelector(".Horizontal");
+        const text = document.querySelector(".Horizontal__text");
+
+        if (!wrapper || !text) {
+            console.log("Horizontal elements not found");
+            return;
+        }
+
+        const split = SplitText.create(text, {
+            type: "chars"
+        });
+
+
+        /* =========================
+           حرکت افقی کل متن
+           ========================= */
+
+        const scrollTween = gsap.to(text, {
+            x: () => -(text.scrollWidth - window.innerWidth),
+            ease: "none",
+
+            scrollTrigger: {
+                trigger: wrapper,
+                pin: true,
+                scrub: 1,
+                start: "top top",
+                end: () => "+=" + (text.scrollWidth - window.innerWidth)
+            }
+        });
+
+
+        /* =========================
+           انیمیشن تک تک حروف
+           ========================= */
+
+        split.chars.forEach((char) => {
+
+            gsap.fromTo(
+                char,
+
+                {
+                    yPercent: "random(-200, 200)",
+                    rotation: "random(-20, 20)",
+                    color: "#FFFFFF"
+                },
+
+                {
+                    yPercent: 0,
+                    rotation: 0,
+                    color: "#F2B367",
+                    ease: "none",
+
+                    scrollTrigger: {
+                        trigger: char,
+                        containerAnimation: scrollTween,
+
+                        start: "left 100%",
+                        end: "left 30%",
+
+                        scrub: 1
+                    }
+                }
+            );
+
+        });
+
+
+        ScrollTrigger.refresh();
+    }
+
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initHorizontalAnimation);
+    } else {
+        initHorizontalAnimation();
+    }
+
+})();
+</script>
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+    const elements = document.querySelectorAll(".reveal-left-to-right");
+
+    elements.forEach((element) => {
+        element.classList.add("js-ready");
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0
+    });
+
+    elements.forEach((element) => observer.observe(element));
+});
+
+</script>
+<style>
+.elementskit-post-image-card:hover .entry-title a {
+    color: #f2b367 !important;
+    transition: color 0.3s ease;
+}
+</style>
+
+<script>
+document.querySelectorAll(
+  '.elementskit-post-image-card:hover .entry-title'
+).forEach(el => el.style.setProperty('color', '#f2b367', 'important'));
+</script>
+
+<style>
+/* Sahar Khodaverdian — Mobile Styles */
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1024px) {
+  /* Tablet-specific rules */
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+
+  /* Global */
+  body {
+    overflow-x: clip;
+  }
+
+  /* Header */
+  .sk-mobile-header {
+    width: 100%;
+  }
+
+  /* Hero */
+  .sk-hero {
+    width: 100%;
+  }
+
+  /* About */
+  .sk-about {
+    width: 100%;
+  }
+
+  /* Articles */
+  .sk-articles {
+    width: 100%;
+  }
+
+  /* Experience */
+  .sk-experience {
+    width: 100%;
+  }
+
+  /* Skills */
+  .sk-skills {
+    width: 100%;
+  }
+}
+	
+
+
+</style>
+
+
+<script>
+(function () {
+  function setupDownloads() {
+    const defaultFileUrl =
+      "/portfolio/wp-content/uploads/2026/10/OpenMe.zip";
+
+    const videoFileUrl =
+      "/portfolio/wp-content/uploads/2026/10/VID_20261026_190525_965.mp4";
+
+    document.querySelectorAll(".download-card").forEach(function (card) {
+      card.style.cursor = "pointer";
+    });
+
+    document.addEventListener("click", function (event) {
+      if (!(event.target instanceof Element)) return;
+
+      const card = event.target.closest(".download-card");
+      if (!card) return;
+
+      event.preventDefault();
+
+      const isVideoCard =
+        card.classList.contains("download-seo-video");
+
+      const fileUrl = isVideoCard
+        ? videoFileUrl
+        : defaultFileUrl;
+
+      if (!fileUrl || fileUrl === "VIDEO_URL_HERE") return;
+
+      const link = document.createElement("a");
+      link.href = fileUrl;
+      link.download = "";
+
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener(
+      "DOMContentLoaded",
+      setupDownloads,
+      { once: true }
+    );
+  } else {
+    setupDownloads();
+  }
+})();
+</script>
+			<meta name="theme-color" content="#0A0909">
+			<link rel="icon" href="/portfolio/wp-content/uploads/2026/10/favnew.svg" sizes="32x32">
+<link rel="icon" href="/portfolio/wp-content/uploads/2026/10/favnew.svg" sizes="192x192">
+<link rel="apple-touch-icon" href="/portfolio/wp-content/uploads/2026/10/favnew.svg">
+<meta name="msapplication-TileImage" content="/portfolio/wp-content/uploads/2026/10/favnew.svg">
+</head>
+<body class="wp-singular post-template-default single single-post postid-2013 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-kit-6 elementor-page elementor-page-2013">
+
+
+<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+
+		<header data-elementor-type="header" data-elementor-id="2053" class="elementor elementor-2053 elementor-location-header" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-b9b66c3 site-header elementor-hidden-tablet elementor-hidden-mobile e-flex e-con-boxed e-con e-parent" data-id="b9b66c3" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-56d2072 elementor-widget elementor-widget-theme-site-logo elementor-widget-image" data-id="56d2072" data-element_type="widget" data-e-type="widget" data-widget_type="theme-site-logo.default">
+				<div class="elementor-widget-container">
+											<a href="/portfolio/">
+			<img fetchpriority="high" width="551" height="153" src="/portfolio/wp-content/uploads/2026/08/lg-W.svg" class="attachment-full size-full wp-image-2083" alt="">				</a>
+											</div>
+				</div>
+				<div class="elementor-element elementor-element-679e18f elementor-nav-menu__align-end elementor-nav-menu--stretch elementor-nav-menu--dropdown-tablet elementor-nav-menu__text-align-aside elementor-widget elementor-widget-nav-menu" data-id="679e18f" data-element_type="widget" data-e-type="widget" data-settings="{&quot;full_width&quot;:&quot;stretch&quot;,&quot;layout&quot;:&quot;horizontal&quot;,&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;&lt;svg aria-hidden=\&quot;true\&quot; class=\&quot;e-font-icon-svg e-fas-caret-down\&quot; viewBox=\&quot;0 0 320 512\&quot; xmlns=\&quot;http:\/\/www.w3.org\/2000\/svg\&quot;&gt;&lt;path d=\&quot;M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\&quot;&gt;&lt;\/path&gt;&lt;\/svg&gt;&quot;,&quot;library&quot;:&quot;fa-solid&quot;}}" data-widget_type="nav-menu.default">
+				<div class="elementor-widget-container">
+								<nav aria-label="Menu" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-none">
+				<ul id="menu-1-679e18f" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-3469"><a href="/portfolio/" class="elementor-item">خانه</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3039"><a href="/portfolio/about/" class="elementor-item">درباره من</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3036"><a href="/portfolio/blog/" class="elementor-item">بلاگ</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3038"><a href="/portfolio/downloads/" class="elementor-item">دانلود</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3037"><a href="/portfolio/projects/" class="elementor-item">پروژه‌ها</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3040"><a href="/portfolio/resume/" class="elementor-item">رزومه</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3041"><a href="/portfolio/consultation/" class="elementor-item">مشاوره</a></li>
+</ul>			</nav>
+						<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
+				<ul id="menu-2-679e18f" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-3469"><a href="/portfolio/" class="elementor-item" tabindex="-1">خانه</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3039"><a href="/portfolio/about/" class="elementor-item" tabindex="-1">درباره من</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3036"><a href="/portfolio/blog/" class="elementor-item" tabindex="-1">بلاگ</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3038"><a href="/portfolio/downloads/" class="elementor-item" tabindex="-1">دانلود</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3037"><a href="/portfolio/projects/" class="elementor-item" tabindex="-1">پروژه‌ها</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3040"><a href="/portfolio/resume/" class="elementor-item" tabindex="-1">رزومه</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3041"><a href="/portfolio/consultation/" class="elementor-item" tabindex="-1">مشاوره</a></li>
+</ul>			</nav>
+						</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-b2f8f46 site-header e-con-full elementor-hidden-desktop elementor-hidden-tablet e-flex e-con e-parent" data-id="b2f8f46" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-0c3015a e-con-full e-flex e-con e-child" data-id="0c3015a" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-f2dab7f elementor-widget-mobile__width-inherit elementor-widget elementor-widget-theme-site-logo elementor-widget-image" data-id="f2dab7f" data-element_type="widget" data-e-type="widget" data-widget_type="theme-site-logo.default">
+				<div class="elementor-widget-container">
+											<a href="/portfolio/">
+			<img fetchpriority="high" width="551" height="153" src="/portfolio/wp-content/uploads/2026/08/lg-W.svg" class="attachment-full size-full wp-image-2083" alt="">				</a>
+											</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-9cad4a0 elementor-widget elementor-widget-html" data-id="9cad4a0" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					
+<div id="sk-mobile-dock" class="sk-dock">
+  
+<nav class="sk-dock-panel" id="sk-dock-nav" aria-label="فهرست موبایل" dir="rtl" inert>
+
+  <a href="/portfolio/" class="sk-dock-link">خانه</a>
+  <a href="/portfolio/about/" class="sk-dock-link">درباره من</a>
+  <a href="/portfolio/blog/" class="sk-dock-link">بلاگ</a>
+  <a href="/portfolio/download/" class="sk-dock-link">دانلود</a>
+  <a href="/portfolio/projects/" class="sk-dock-link">پروژه‌ها</a>
+  <a href="/portfolio/resume/" class="sk-dock-link">رزومه</a>
+  <a href="/portfolio/consultation/" class="sk-dock-link">مشاوره</a>
+
+</nav>
+
+
+  <button type="button" class="sk-dock-trigger" aria-controls="sk-dock-nav" aria-expanded="false" aria-label="باز کردن فهرست">
+    <span class="sk-dock-icon" aria-hidden="true">
+      <i></i><i></i>
+    </span>
+    <span class="sk-dock-label">فهرست</span>
+    <span class="sk-dock-en">MENU</span>
+  </button>
+</div>
+
+<style>
+@media (max-width:767px) {
+  #sk-mobile-dock {
+    --sk-bg: #101010;
+    --sk-line: #39342d;
+    --sk-gold: #c7a16d;
+    --sk-white: #f1f1f1;
+
+    
+position: fixed !important;
+top: auto !important;
+right: auto !important;
+bottom: calc(20px + env(safe-area-inset-bottom)) !important;
+left: 50% !important;
+transform: translate3d(-50%, 0, 0) !important;
+width: min(290px, calc(100vw - 40px)) !important;
+margin: 0 !important;
+z-index: 2147483000 !important;
+
+    
+  }
+
+  #sk-mobile-dock,
+  #sk-mobile-dock * {
+    box-sizing: border-box;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    filter: none !important;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  #sk-mobile-dock .sk-dock-panel {
+    background: var(--sk-bg);
+    border: 1px solid var(--sk-line);
+    border-radius: 12px;
+    padding: 17px 20px 12px;
+    margin-bottom: 9px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+    pointer-events: none;
+    transition:
+      opacity .28s ease,
+      transform .28s ease,
+      visibility .28s;
+  }
+
+  #sk-mobile-dock.is-open .sk-dock-panel {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  #sk-mobile-dock .sk-dock-heading {
+    font: 10px/1.5 Arial, sans-serif;
+    letter-spacing: 1.8px;
+    color: var(--sk-gold);
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--sk-line);
+    text-align: left;
+  }
+
+  #sk-mobile-dock .sk-dock-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    padding: 11px 0;
+    border: 0;
+    border-bottom: 1px solid #242424;
+    background: transparent !important;
+    color: var(--sk-white) !important;
+    text-decoration: none !important;
+    font-size: 14px;
+    font-family: inherit;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+
+  #sk-mobile-dock .sk-dock-link:last-child {
+    border-bottom: 0;
+  }
+
+  #sk-mobile-dock .sk-dock-link span:first-child {
+    color: var(--sk-gold);
+    font: 10px Arial, sans-serif;
+  }
+
+  #sk-mobile-dock .sk-dock-trigger {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    width: 156px;
+    height: 43px;
+    margin: 0 auto !important;
+    padding: 0 16px !important;
+    background: var(--sk-bg) !important;
+    background-image: none !important;
+    border: 1px solid var(--sk-line) !important;
+    border-radius: 24px !important;
+    color: var(--sk-white) !important;
+    font-family: inherit !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1 !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    outline-offset: 3px;
+    cursor: pointer;
+    transition: border-color .25s ease;
+  }
+
+  #sk-mobile-dock .sk-dock-trigger:hover,
+  #sk-mobile-dock .sk-dock-trigger:focus,
+  #sk-mobile-dock .sk-dock-trigger:active {
+    background: var(--sk-bg) !important;
+    color: var(--sk-white) !important;
+    border-color: var(--sk-gold) !important;
+    box-shadow: none !important;
+  }
+
+  #sk-mobile-dock .sk-dock-trigger:focus-visible {
+    outline: 1px solid var(--sk-gold);
+  }
+
+  #sk-mobile-dock .sk-dock-en {
+    font: 9px Arial, sans-serif;
+    letter-spacing: 1px;
+    color: var(--sk-gold);
+  }
+
+  #sk-mobile-dock .sk-dock-icon {
+    width: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  #sk-mobile-dock .sk-dock-icon i {
+    display: block;
+    width: 16px;
+    height: 1px;
+    background: var(--sk-gold);
+    transition: transform .25s ease;
+  }
+
+  #sk-mobile-dock.is-open .sk-dock-icon i:first-child {
+    transform: translateY(3px) rotate(45deg);
+  }
+
+  #sk-mobile-dock.is-open .sk-dock-icon i:last-child {
+    transform: translateY(-3px) rotate(-45deg);
+  }
+
+  #sk-mobile-dock.is-open .sk-dock-label {
+    font-size: 0;
+  }
+
+  #sk-mobile-dock.is-open .sk-dock-label::after {
+    content: "بستن";
+    font-size: 12px;
+  }
+}
+
+@media (min-width:768px) {
+  #sk-mobile-dock {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  #sk-mobile-dock *,
+  #sk-mobile-dock *::before,
+  #sk-mobile-dock *::after {
+    transition: none !important;
+  }
+}
+</style>
+
+
+<script>
+(function () {
+  function initDock() {
+    const dock = document.getElementById('sk-mobile-dock');
+    if (!dock || dock.dataset.ready === '1') return;
+
+    // Move dock outside Elementor's header containers
+    document.body.appendChild(dock);
+
+    dock.dataset.ready = '1';
+
+    const trigger = dock.querySelector('.sk-dock-trigger');
+    const panel = dock.querySelector('.sk-dock-panel');
+
+    if (!trigger || !panel) return;
+
+    function setOpen(open) {
+      dock.classList.toggle('is-open', open);
+
+      trigger.setAttribute(
+        'aria-expanded',
+        String(open)
+      );
+
+      trigger.setAttribute(
+        'aria-label',
+        open ? 'بستن فهرست' : 'باز کردن فهرست'
+      );
+
+      panel.inert = !open;
+    }
+
+    trigger.addEventListener('click', function () {
+      setOpen(!dock.classList.contains('is-open'));
+    });
+
+    dock.querySelectorAll('.sk-dock-link').forEach(function (link) {
+      link.addEventListener('click', function () {
+        setOpen(false);
+      });
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' &&
+          dock.classList.contains('is-open')) {
+        setOpen(false);
+        trigger.focus();
+      }
+    });
+
+    document.addEventListener('click', function (event) {
+      if (!dock.contains(event.target) &&
+          dock.classList.contains('is-open')) {
+        setOpen(false);
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initDock);
+  } else {
+    initDock();
+  }
+})();
+</script>
+
+				</div>
+				</div>
+				</div>
+				</header>
+		
+<main id="content" class="site-main post-2013 post type-post status-publish format-standard has-post-thumbnail hentry category-98 tag-97">
+
+	
+	<div class="page-content">
+				<div data-elementor-type="wp-post" data-elementor-id="2013" class="elementor elementor-2013" data-elementor-post-type="post">
+				<div class="elementor-element elementor-element-4bcec16d e-flex e-con-boxed e-con e-parent" data-id="4bcec16d" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-89c3d28 elementor-widget elementor-widget-spacer" data-id="89c3d28" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-2d4a8b0 e-con-full e-flex e-con e-child" data-id="2d4a8b0" data-element_type="container" data-e-type="container">
+					<h2 data-interaction-id="6f5c185" class="e-6f5c185-9fe2dbf e-heading-base e-default-h2" data-e-type="widget" data-id="6f5c185">۵ سایتی که هر طراحی باید بشناسد!</h2>
+				</div>
+				<div class="elementor-element elementor-element-53fce88 elementor-widget elementor-widget-spacer" data-id="53fce88" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-be2cc9a e-con-full e-flex e-con e-child" data-id="be2cc9a" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-2bea959 elementor-widget elementor-widget-image" data-id="2bea959" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" src="/portfolio/wp-content/uploads/2026/08/rrRpTxxPORqxWTbyDFTJ3ImwbMw-zBtxG4yoRUKWt0eC0J_CNw-1.png" title="" alt="" loading="lazy">															</div>
+				</div>
+				<div class="elementor-element elementor-element-3540e38 elementor-widget elementor-widget-spacer" data-id="3540e38" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-1d280840 elementor-widget elementor-widget-text-editor" data-id="1d280840" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p></p>
+<p class="wp-block-paragraph">نتیجه یک طراحی، هرچقدر هم که در ذهن ما بی‌نقص باشد، اجرای اصولی آن تضمین شده نیست! در واقعیت اگر مسیر طراحی درست اجرا نشود، با یک ایده ناپایدار و پر از خطای محاسباتی روبه‌رو خواهیم بود. این اتفاق، دقیقاً همان چالشی است که به عنوان طراح رابط کاربری (UI) در غیاب ابزارهای استاندارد با آن مواجه می‌شویم.</p><p><br></p>
+<p></p>
+<p class="wp-block-paragraph">ما می‌دانید کاربر باید چه مسیری را طی کند، اما انتخاب دستی ده‌ها رنگ، طراحی تک‌تک آیکون‌ها و حدس زدن رفتار نهایی مخاطب، نه‌تنها فرسایشی است، بلکه احتمال خطای انسانی را به شدت افزایش می‌دهد. طراحی رابط کاربری صرفاً خلق یک تصویر زیبا نیست؛ بلکه مهندسیِ بصریِ اطلاعات است. برای رسیدن به این دقت مهندسی‌شده، شناخت و استفاده از مراجعی که بتوانند فرآیندها را استاندارد و تسریع کنند، یک ضرورت است. در ادامه، پنج پایگاه کلیدی را بررسی می‌کنیم که فاصله میان یک طراحی سلیقه‌ای و یک محصول کاملاً حرفه‌ای را پر می‌کنند.</p><p><br></p><p><br></p>
+<p></p>
+<p class="wp-block-paragraph"><strong>معماری رنگ‌ها در چند ثانیه با Coolors</strong></p>
+<p></p>
+<p class="wp-block-paragraph">پایه و اساس هر هویت بصری در وب، انتخاب دقیق هارمونی رنگ‌ها است. رنگ‌ها پیش از آنکه جنبه زیبایی‌شناختی داشته باشند، وظیفه انتقال لحن برند و تفکیک ساختار اطلاعات را بر عهده دارند. پلتفرم کالرز(Coolors) به عنوان یک ابزار پردازشی قدرتمند، این امکان را فراهم می‌کند تا از فرآیند طولانی و پرخطای انتخاب دستی رنگ‌ها عبور کنید. این سایت با استفاده از الگوریتم‌های دقیق، در چند ثانیه پالت‌های رنگی منطقی و کاملاً منسجمی را تولید می‌کند. طراح می‌تواند کدهای رنگی سازمانی را قفل کرده و بر اساس آن‌ها، رنگ‌های مکمل و متضاد را با دقتی ریاضی‌گونه استخراج کند. این ابزار، انتخاب رنگ را از یک چالش شهودی به یک سیستم ساختاریافته تبدیل می‌کند.</p>
+<p></p>
+<p class="has-text-align-left wp-block-paragraph"><a href="https://coolors.co/">https://coolors.co</a></p>
+<p></p>
+<p class="wp-block-paragraph"><strong><br></strong></p><p><strong><br></strong></p><p><strong>آزمون خوانایی و دسترس‌پذیری با Contrast Ratio</strong></p>
+<p></p>
+<p class="wp-block-paragraph">یکی از بزرگ‌ترین اشتباهات در طراحی وب، فدا کردن خوانایی به پای زیبایی بصری است. شما ممکن است جذاب‌ترین پالت رنگی را در کولورز ساخته باشید، اما اگر متن خاکستری روشن را روی پس‌زمینه سفید قرار دهید، کاربر برای خواندن محتوا دچار زحمت می‌شود. در منطق تجربه کاربری، محتوایی که به راحتی خوانده نشود، عملاً وجود ندارد. ابزار کنتراست ریشیو (Contrast Ratio) دقیقاً برای حل این مسئله طراحی شده است. این ابزار به شما اجازه می‌دهد تباین میان رنگ متن و پس‌زمینه را به صورت دقیق و بر اساس استانداردهای جهانی تست کنید. خروجی این سایت به شما نشان می‌دهد که آیا ترکیب رنگی انتخابی شما برای چشمان کاربر، به‌ویژه در شرایط نوری مختلف یا برای افراد دارای ضعف بینایی، بهینه‌سازی شده است یا نیاز به اصلاح دارد.</p>
+<p></p>
+<p class="has-text-align-left wp-block-paragraph"><a href="https://contrast-ratio.org/">https://contrast-ratio.org</a></p>
+<p></p>
+<p class="wp-block-paragraph"><strong><br></strong></p><p><strong><br></strong></p><p><strong>یکپارچگی نشانه‌شناسی بصری با Lucide</strong></p>
+<p></p>
+<p class="wp-block-paragraph">پس از تثبیت پایه‌های رنگی و متنی، نوبت به نشانه‌ها و علائم هدایت‌گر می‌رسد. آیکون‌ها در یک وب‌سایت، نقش تابلوهای راهنمای مسیر را ایفا می‌کنند؛ بنابراین باید زبانی مشترک، فرمی یکپارچه و خوانایی بالایی داشته باشند. کتابخانه لوسید (Lucide) یک مرجع بسیار جامع برای دسترسی به آیکون‌های وکتور است. تفاوت این مرجع با مجموعه‌های پراکنده در این است که لوسید امکان شخصی‌سازی کامل ضخامت خطوط، ابعاد و رنگ‌ها را در اختیار طراح می‌گذارد. استفاده از این ابزار تضمین می‌کند که از هدرِ سایت (Header) تا بخش پرداخت، تمام آیکون‌ها از یک منطق هندسیِ واحد پیروی کنند و ذهن کاربر درگیر ناهماهنگی‌های بصری نشود.</p>
+<p></p>
+<p class="has-text-align-left wp-block-paragraph"><a href="https://lucide.dev/">https://lucide.dev</a></p>
+<p></p>
+<p class="wp-block-paragraph"><strong><br></strong></p><p><strong><br></strong></p><p><strong>طراحی مبتنی بر داده‌های رفتاری در Good UI</strong></p>
+<p></p>
+<p class="wp-block-paragraph">چگونه متوجه می‌شوید که یک دکمه در سمت راست صفحه بازخورد بهتری دارد یا سمت چپ؟ در گذشته، طراحان بر اساس حدس و گمان یا سلیقه شخصی به این سوالات پاسخ می‌دادند؛ اما امروزه طراحی رابط کاربری بر پایه داده‌های اثبات‌شده پیش می‌رود. پایگاه گود یوآی (Good UI) دقیقاً روی همین نقطه متمرکز است. این سایت به جای ارائه نظرات شخصی، نتایج تست‌های A/B و تحلیل رفتارهای واقعی کاربران در سایت‌های بزرگ را منتشر می‌کند. با مطالعه الگوهای این سایت، شما متوجه می‌شوید که کدام چیدمان‌ها نرخ تبدیل (Conversion Rate) را افزایش می‌دهند و کدام ساختارها باعث سردرگمی مخاطب می‌شوند. گود یوآی به طراح کمک می‌کند تا تصمیمات خود را بر مبنای روانشناسی رفتار و آمار دقیق اتخاذ کند.</p>
+<p></p>
+<p class="has-text-align-left wp-block-paragraph"><a href="https://goodui.org/">https://goodui.org</a></p>
+<p></p>
+<p class="wp-block-paragraph"><strong><br></strong></p><p><strong><br></strong></p><p><strong>مهندسی معکوسِ ساختارهای پیشرو در Awwwards</strong></p>
+<p></p>
+<p class="wp-block-paragraph">برای خروج از چرخه‌های تکراری طراحی و ارتقای سطح کیفی پروژه‌ها، بررسی نمونه‌های موفق بین‌المللی یک نیاز اساسی است. پلتفرم اواردز (Awwwards) صرفاً یک گالری برای تماشای سایت‌های زیبا نیست؛ بلکه یک پایگاه تحلیلی برای کالبدشکافیِ برترین پروژه‌های وب در سطح جهان است. در این سایت، پروژه‌ها از سه منظرِ طراحی، کاربردپذیری و خلاقیت تکنیکال توسط داوران متخصص امتیازدهی می‌شوند. بررسی روزانه این مرجع به طراحان حرفه‌ای اجازه می‌دهد تا معماریِ اطلاعات، انیمیشن‌های تعاملی و راهکارهای نوآورانه را تحلیل کرده و از آن‌ها برای ارتقای استانداردهای ساختاری در پروژه‌های بومی خود ایده بگیرند.</p>
+<p></p>
+<p class="has-text-align-left wp-block-paragraph"><a href="https://www.awwwards.com/">https://www.awwwards.com</a></p>
+<p></p>
+<p class="wp-block-paragraph"><strong>جمع‌بندی</strong></p>
+<p></p>
+<p class="wp-block-paragraph">ابزارهای طراحی، جایگزین تفکر و استراتژی طراح نیستند؛ بلکه امتداد منطق او برای اجرای بی‌نقص ایده‌ها به شمار می‌روند. ترکیب سرعت کولورز، دقت کنتراست ریشیو، نظم لوسید، داده‌محوری گود یوآی و استانداردهای اواردز، یک شبکه حمایتی قدرتمند برای هر پروژه تحت وب می‌سازد. تسلط بر این پنج مرجع، به شما کمک می‌کند تا از درگیری با جزئیاتِ فرسایشی رها شده و تمرکز خود را بر روی هدف نهایی، یعنی خلق یک تجربه کاربری منطقی، کارآمد و بی‌نقص معطوف کنید.</p>
+<p></p>
+<p class="wp-block-paragraph"></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-ce41b7e elementor-widget elementor-widget-spacer" data-id="ce41b7e" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-94a9529 e-flex e-con-boxed e-con e-parent" data-id="94a9529" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-6bdbdc2 e-con-full e-flex e-con e-child" data-id="6bdbdc2" data-element_type="container" data-e-type="container">
+					<h4 data-interaction-id="b0bc4ae" class="e-b0bc4ae-8b13429 e-heading-base e-default-h4" data-e-type="widget" data-id="b0bc4ae">مطالب مرتبط</h4>
+				<div class="elementor-element elementor-element-ec2df42 elementor-widget elementor-widget-spacer" data-id="ec2df42" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+				</div>
+					</div>
+				</div>
+				</div>
+		
+		
+				<div class="post-tags">
+			<span class="tag-links">Tagged <a href="/portfolio/tag/%D9%BE%D9%84%D8%A7%DA%AF%DB%8C%D9%86%D8%8C-%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF/" rel="tag">پلاگین، دانلود</a></span>		</div>
+			</div>
+
+	
+</main>
+
+			<footer data-elementor-type="footer" data-elementor-id="2067" class="elementor elementor-2067 elementor-location-footer" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-aa50762 elementor-hidden-mobile e-flex e-con-boxed e-con e-parent" data-id="aa50762" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-d28c9fc e-con-full e-flex e-con e-child" data-id="d28c9fc" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-d432a0b e-con-full e-flex e-con e-child" data-id="d432a0b" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-d57a873 e-con-full e-flex e-con e-child" data-id="d57a873" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-5ec3056 e-con-full e-flex e-con e-child" data-id="5ec3056" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-42f502f elementor-widget elementor-widget-html" data-id="42f502f" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					
+<div class="persian-clock">
+
+    <!-- آیکون ساعت -->
+    <svg class="clock-icon" xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"></circle>
+        <polyline points="12 6 12 12 16 14"></polyline>
+    </svg>
+
+    <!-- ساعت -->
+    <span class="clock-time"></span>
+
+    <!-- جداکننده -->
+    <span class="clock-divider">|</span>
+
+    <!-- تاریخ -->
+    <span class="clock-date"></span>
+
+</div>
+
+
+<style>
+
+/* Persian Clock */
+.persian-clock {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    direction: rtl;
+    gap: 8px;
+
+    color: #ffffff;
+    border-radius: 6px;
+
+    font-family: "IRANF", sans-serif !important;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.5;
+
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+/* اعمال فونت روی تمام متن‌های ویجت */
+.persian-clock,
+.persian-clock span {
+    font-family: "IRANF", sans-serif !important;
+}
+
+.persian-clock .clock-date,
+.persian-clock .clock-time {
+    display: inline-block;
+    direction: ltr;r
+}
+
+.persian-clock .clock-divider {
+    opacity: 0.45;
+}
+
+.persian-clock .clock-icon {
+    flex-shrink: 0;
+    opacity: 0.9;
+}
+
+
+/* Mobile */
+@media (max-width: 767px) {
+
+    .persian-clock {
+        font-size: 11px;
+        gap: 6px;
+        padding: 7px 10px;
+    }
+
+    .persian-clock .clock-icon {
+        width: 16px;
+        height: 16px;
+    }
+
+}
+
+</style>
+
+
+<script>
+
+(function () {
+
+    const clocks = document.querySelectorAll(".persian-clock");
+
+    const dateFormatter = new Intl.DateTimeFormat(
+        "fa-IR-u-ca-persian-nu-arabext",
+        {
+            timeZone: "Asia/Tehran",
+            weekday: "long",
+            day: "numeric",
+            month: "long",
+            year: "numeric"
+        }
+    );
+
+    const timeFormatter = new Intl.DateTimeFormat(
+        "fa-IR-u-nu-arabext",
+        {
+            timeZone: "Asia/Tehran",
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit",
+            hourCycle: "h23"
+        }
+    );
+
+    function updateClock() {
+
+        const now = new Date();
+
+        const date = dateFormatter.format(now);
+        const time = timeFormatter.format(now);
+
+        clocks.forEach(function (clock) {
+
+            clock.querySelector(".clock-date").textContent = date;
+            clock.querySelector(".clock-time").textContent = time;
+
+        });
+
+    }
+
+    updateClock();
+
+    setInterval(updateClock, 1000);
+
+})();
+
+</script>				</div>
+				</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-77ff1e0 e-con-full e-flex e-con e-child" data-id="77ff1e0" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-58742e1 e-con-full e-flex e-con e-child" data-id="58742e1" data-element_type="container" data-e-type="container">
+				</div>
+		<div class="elementor-element elementor-element-f248674 e-con-full e-flex e-con e-child" data-id="f248674" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-277d04c e-con-full e-flex e-con e-child" data-id="277d04c" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-b994104 elementor-widget elementor-widget-heading" data-id="b994104" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<span class="elementor-heading-title elementor-size-default">سحر خداوردیان</span>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-f793280 e-con-full e-flex e-con e-child" data-id="f793280" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-c53cbaa elementor-nav-menu__align-end elementor-nav-menu--dropdown-tablet elementor-nav-menu__text-align-aside elementor-nav-menu--toggle elementor-nav-menu--burger elementor-widget elementor-widget-nav-menu" data-id="c53cbaa" data-element_type="widget" data-e-type="widget" data-settings="{&quot;layout&quot;:&quot;horizontal&quot;,&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;&lt;svg aria-hidden=\&quot;true\&quot; class=\&quot;e-font-icon-svg e-fas-caret-down\&quot; viewBox=\&quot;0 0 320 512\&quot; xmlns=\&quot;http:\/\/www.w3.org\/2000\/svg\&quot;&gt;&lt;path d=\&quot;M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\&quot;&gt;&lt;\/path&gt;&lt;\/svg&gt;&quot;,&quot;library&quot;:&quot;fa-solid&quot;},&quot;toggle&quot;:&quot;burger&quot;}" data-widget_type="nav-menu.default">
+				<div class="elementor-widget-container">
+								<nav aria-label="Menu" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-none">
+				<ul id="menu-1-c53cbaa" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3042"><a href="/portfolio/resume/" class="elementor-item">رزومه</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3045"><a href="/portfolio/projects/" class="elementor-item">پروژه‌ها</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3147"><a href="/portfolio/videocast/" class="elementor-item">ویدئوکست</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3043"><a href="/portfolio/downloads/" class="elementor-item">دانلود</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3044"><a href="/portfolio/consultation/" class="elementor-item">مشاوره</a></li>
+</ul>			</nav>
+					<div class="elementor-menu-toggle" role="button" tabindex="0" aria-label="Menu Toggle" aria-expanded="false">
+			<svg aria-hidden="true" role="presentation" class="elementor-menu-toggle__icon--open e-font-icon-svg e-eicon-menu-bar" viewbox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M104 333H896C929 333 958 304 958 271S929 208 896 208H104C71 208 42 237 42 271S71 333 104 333ZM104 583H896C929 583 958 554 958 521S929 458 896 458H104C71 458 42 487 42 521S71 583 104 583ZM104 833H896C929 833 958 804 958 771S929 708 896 708H104C71 708 42 737 42 771S71 833 104 833Z"></path></svg><svg aria-hidden="true" role="presentation" class="elementor-menu-toggle__icon--close e-font-icon-svg e-eicon-close" viewbox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M742 167L500 408 258 167C246 154 233 150 217 150 196 150 179 158 167 167 154 179 150 196 150 212 150 229 154 242 171 254L408 500 167 742C138 771 138 800 167 829 196 858 225 858 254 829L496 587 738 829C750 842 767 846 783 846 800 846 817 842 829 829 842 817 846 804 846 783 846 767 842 750 829 737L588 500 833 258C863 229 863 200 833 171 804 137 775 137 742 167Z"></path></svg>		</div>
+					<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
+				<ul id="menu-2-c53cbaa" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3042"><a href="/portfolio/resume/" class="elementor-item" tabindex="-1">رزومه</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3045"><a href="/portfolio/projects/" class="elementor-item" tabindex="-1">پروژه‌ها</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3147"><a href="/portfolio/videocast/" class="elementor-item" tabindex="-1">ویدئوکست</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3043"><a href="/portfolio/downloads/" class="elementor-item" tabindex="-1">دانلود</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3044"><a href="/portfolio/consultation/" class="elementor-item" tabindex="-1">مشاوره</a></li>
+</ul>			</nav>
+						</div>
+				</div>
+				</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-15fba7c e-con-full e-flex e-con e-child" data-id="15fba7c" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-076f08d elementor-widget elementor-widget-heading" data-id="076f08d" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<p class="elementor-heading-title elementor-size-default">© 2026 سحر خداوردیان</p>				</div>
+				</div>
+				<div class="elementor-element elementor-element-821690b elementor-widget elementor-widget-spacer" data-id="821690b" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-bb37de0 elementor-hidden-desktop e-flex e-con-boxed e-con e-parent" data-id="bb37de0" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-0cb2e9a elementor-widget elementor-widget-html" data-id="0cb2e9a" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					
+<footer class="sk-footer-mobile" dir="rtl">
+
+  <div class="sk-footer-name">
+    سحر خداوردیان
+  </div>
+
+  <nav class="sk-footer-links" aria-label="لینک‌های فوتر">
+    <a href="/portfolio/">خانه</a>
+    <a href="/portfolio/about/">درباره من</a>
+    <a href="/portfolio/blog/">بلاگ</a>
+    <a href="/portfolio/projects/">پروژه‌ها</a>
+    <a href="/portfolio/resume/">رزومه</a>
+    <a href="/portfolio/downloads/">دانلود</a>
+    <a href="/portfolio/consultation/">مشاوره</a>
+  </nav>
+
+  <div class="sk-footer-clock">
+    <svg viewbox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+      <circle cx="12" cy="12" r="9"></circle>
+      <path d="M12 6v6l4 2"></path>
+    </svg>
+    <time id="sk-footer-datetime"></time>
+  </div>
+
+  <div class="sk-footer-copyright">
+    © <span id="sk-footer-year">2026</span> سحر خداوردیان
+  </div>
+
+</footer>
+
+<style>
+@media (max-width: 767px) {
+
+  .sk-footer-mobile,
+  .sk-footer-mobile * {
+    box-sizing: border-box;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  .sk-footer-mobile {
+    width: 100%;
+    background: #090909;
+    color: #eee;
+    padding: 65px 20px 20px;
+    text-align: center;
+    border: none;
+    border-radius: 0;
+    font-family: inherit;
+  }
+
+  .sk-footer-name {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+
+  .sk-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    column-gap: 25px;
+    row-gap: 18px;
+    max-width: 350px;
+    margin: 0 auto 32px;
+  }
+
+  .sk-footer-links a {
+    color: #aaa !important;
+    background: transparent !important;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.8;
+    text-decoration: none !important;
+    border: none !important;
+    padding: 0;
+    transition: color .2s ease;
+  }
+
+  .sk-footer-links a:hover,
+  .sk-footer-links a:focus-visible {
+    color: #d0aa75 !important;
+  }
+
+  .sk-footer-clock {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    color: #e5e5e5;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.8;
+    white-space: nowrap;
+  }
+
+  .sk-footer-clock svg {
+    flex-shrink: 0;
+    color: #f2b367;
+  }
+
+  .sk-footer-copyright {
+    margin-top: 50px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #888;
+    line-height: 1.8;
+  }
+}
+
+@media (min-width: 768px) {
+  .sk-footer-mobile {
+    display: none !important;
+  }
+}
+</style>
+
+<script>
+(function () {
+  function initFooter() {
+    const dateEl = document.getElementById('sk-footer-datetime');
+    const yearEl = document.getElementById('sk-footer-year');
+    if (!dateEl || dateEl.dataset.ready) return;
+
+    dateEl.dataset.ready = '1';
+
+    const timezone = 'Asia/Tehran';
+
+    function updateClock() {
+      const now = new Date();
+
+      const date = new Intl.DateTimeFormat('fa-IR-u-ca-persian', {
+        timeZone: timezone,
+        weekday: 'long',
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric'
+      }).format(now);
+
+      const time = new Intl.DateTimeFormat('fa-IR', {
+        timeZone: timezone,
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: false
+      }).format(now);
+
+      dateEl.textContent = date + ' — ' + time;
+      dateEl.dateTime = now.toISOString();
+
+      if (yearEl) {
+        yearEl.textContent = new Intl.DateTimeFormat('en-US', {
+          timeZone: timezone,
+          year: 'numeric'
+        }).format(now);
+      }
+    }
+
+    updateClock();
+    setInterval(updateClock, 1000);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initFooter);
+  } else {
+    initFooter();
+  }
+})();
+</script>
+				</div>
+				</div>
+					</div>
+				</div>
+				</footer>
+		
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/hello-elementor/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script type='module' id="instantpage-js" src="/portfolio/wp-content/plugins/instant-page/instantpage.js?ver=5.7.0"></script>
+<script id="hello-theme-frontend-js" src="/portfolio/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=3.5.2"></script>
+<script id="elementor-webpack-runtime-js" src="/portfolio/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.2"></script>
+<script id="elementor-frontend-modules-js" src="/portfolio/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.2"></script>
+<script id="jquery-ui-core-js-before">
+jQuery.uiBackCompat = true;
+//# sourceURL=jquery-ui-core-js-before
+</script>
+<script id="jquery-ui-core-js" src="/portfolio/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2"></script>
+<script id="elementor-frontend-js-extra">
+var PremiumSettings = {"ajaxurl":"/portfolio/wp-admin/admin-ajax.php","nonce":"6ab8a9883f"};
+//# sourceURL=elementor-frontend-js-extra
+</script>
+<script id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.4.2","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"e_mcp_revision_snapshots":true,"nested-elements":true,"e_atomic_elements":true,"e_opt_in_v4":true,"markdown_rendering":true,"import-export-customization":true,"e_pro_atomic_form":true,"e_pro_collection_loop":true,"mega-menu":true},"urls":{"assets":"\/portfolio\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"\/portfolio\/wp-admin\/admin-ajax.php","uploadUrl":"\/portfolio\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"3168c30e28","atomicFormsSendForm":"51954b3494"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"body_background_background":"classic","active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","hello_header_logo_type":"logo","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":2013,"title":"%D8%A7%D9%81%D8%B2%D9%88%D9%86%D9%87%20IronShield%20Firewall%20%E2%80%93%20Sahar%20Khodaverdian","excerpt":"","featuredImage":"\/portfolio\/wp-content\/uploads\/2026\/09\/download-12-1024x1024.webp"}};
+//# sourceURL=elementor-frontend-js-before
+</script>
+<script id="elementor-frontend-js" src="/portfolio/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.2"></script>
+<script id="smartmenus-js" src="/portfolio/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1"></script>
+<script id="pa-elements-handler-js" src="/portfolio/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/elements-handler.min.js?ver=4.11.122"></script>
+<script id="wp-hooks-js" src="/portfolio/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="/portfolio/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="elementor-pro-frontend-js-before">
+var ElementorProFrontendConfig = {"ajaxurl":"\/portfolio\/wp-admin\/admin-ajax.php","nonce":"3c146486b9","urls":{"assets":"\/portfolio\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"\/portfolio\/wp-json\/"},"settings":{"lazy_load_background_images":false},"popup":{"hasPopUps":false},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"en_US","app_id":""},"lottie":{"defaultAnimationUrl":"\/portfolio\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
+//# sourceURL=elementor-pro-frontend-js-before
+</script>
+<script id="elementor-pro-frontend-js" src="/portfolio/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.4.2"></script>
+<script id="pro-elements-handlers-js" src="/portfolio/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.4.2"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"/portfolio/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=/portfolio/wp-includes/js/wp-emoji-loader.min.js
+</script>
+<script>
+console.log(
+  "%c\n" + 
+  "███████╗ █████╗ ██╗  ██╗ █████╗ ██████╗ \n" +
+  "██╔════╝██╔══██╗██║  ██║██╔══██╗██╔══██╗\n" +
+  "███████╗███████║███████║███████║███████╔╝\n" +
+  "╚════██║██╔══██║██╔══██║██╔══██║██╔══██╗\n" +
+  "███████║██║  ██║██║  ██║██║  ██║██║  ██║\n" +
+  "╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝",
+  "color: #bd7b4f; font-size: 12px; font-weight: bold; font-family: monospace; line-height: 1.2; text-shadow: 0px 0px 5px #5e3024;"
+);
+	
+console.log(
+  "%cDesigned with ♥ by Sahar Khodaverdian | FUTURE Full-Stack Developer & SEO Expert",
+  "color: #bd7b4f; font-size: 13px; font-weight: 700; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; letter-spacing: 1px; text-shadow: 0px 0px 3px #5e3024; padding-top:10px;"
+);
+</script>
+
+
+</body>
+</html>
